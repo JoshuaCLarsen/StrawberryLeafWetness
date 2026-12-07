@@ -1,0 +1,6 @@
+data/
+splitting_state.json
+splitting_state.json.*.tmp
+.*.tmp
+__pycache__/
+*.pyc
