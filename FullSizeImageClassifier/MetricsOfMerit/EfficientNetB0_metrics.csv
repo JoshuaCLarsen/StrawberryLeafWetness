@@ -1,0 +1,2 @@
+Comparison,PositiveClass,ValidSamples,TruePositive,FalsePositive,TrueNegative,FalseNegative,Accuracy,Precision,Recall,F1
+EfficientNetB0,Dew,415,60,29,308,18,0.886746987951807,0.674157303370786,0.769230769230769,0.718562874251497

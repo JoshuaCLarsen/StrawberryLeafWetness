@@ -1,0 +1,2 @@
+Comparison,PositiveClass,ValidSamples,TruePositive,FalsePositive,TrueNegative,FalseNegative,Accuracy,Precision,Recall,F1
+EconetCART,Dew,415,57,62,275,21,0.8,0.478991596638655,0.730769230769231,0.578680203045685

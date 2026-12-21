@@ -1,0 +1,2 @@
+Comparison,PositiveClass,ValidSamples,TruePositive,FalsePositive,TrueNegative,FalseNegative,Accuracy,Precision,Recall,F1
+GridSWEB,Dew,415,60,67,270,18,0.795180722891566,0.47244094488189,0.769230769230769,0.585365853658537

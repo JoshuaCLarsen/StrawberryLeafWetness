@@ -1,0 +1,2 @@
+Comparison,PositiveClass,ValidSamples,TruePositive,FalsePositive,TrueNegative,FalseNegative,Accuracy,Precision,Recall,F1
+EconetSensor,Dew,415,61,52,285,17,0.833734939759036,0.539823008849557,0.782051282051282,0.638743455497382

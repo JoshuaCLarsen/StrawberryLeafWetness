@@ -1,0 +1,2 @@
+Comparison,PositiveClass,ValidSamples,TruePositive,FalsePositive,TrueNegative,FalseNegative,Accuracy,Precision,Recall,F1
+StationSWEB,Dew,415,63,102,235,15,0.718072289156626,0.381818181818182,0.807692307692308,0.518518518518518

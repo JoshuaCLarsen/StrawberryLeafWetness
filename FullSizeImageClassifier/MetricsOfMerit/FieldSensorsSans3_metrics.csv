@@ -1,0 +1,2 @@
+Comparison,PositiveClass,ValidSamples,TruePositive,FalsePositive,TrueNegative,FalseNegative,Accuracy,Precision,Recall,F1
+FieldSensorsSans3,Dew,415,43,55,282,35,0.783132530120482,0.438775510204082,0.551282051282051,0.488636363636364

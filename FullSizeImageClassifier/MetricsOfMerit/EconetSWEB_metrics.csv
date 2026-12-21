@@ -1,0 +1,2 @@
+Comparison,PositiveClass,ValidSamples,TruePositive,FalsePositive,TrueNegative,FalseNegative,Accuracy,Precision,Recall,F1
+EconetSWEB,Dew,415,74,121,216,4,0.698795180722892,0.379487179487179,0.948717948717949,0.542124542124542
